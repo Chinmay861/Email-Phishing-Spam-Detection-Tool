@@ -1,0 +1,10 @@
+email-validator
+scikit-learn
+pandas
+numpy
+requests
+beautifulsoup4
+python-magic
+mailparser
+joblib
+tqdm
